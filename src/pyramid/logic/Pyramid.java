@@ -14,16 +14,18 @@ public class Pyramid {
     }
 
     private void drawLevel(int level) {
-        if (level < 4) {
-            Ring current = rings[level];
-
-            if (current != null) {
-                int indent = (9 - current.getWidth()) / 2;
-                current.draw(indent);
-            }
-
-            drawLevel(level + 1);
+        if (level == 4) {
+            return;
         }
+
+        Ring current = rings[level];
+
+        if (current != null) {
+            int indent = (9 - current.getWidth()) / 2;
+            current.draw(indent);
+        }
+
+        drawLevel(level + 1);
     }
 
     public void check() {

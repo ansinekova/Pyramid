@@ -10,5 +10,5 @@ public class Ring3 extends Ring {
     public int getNumber() { return 3; }
 
     @Override
-    public int getWidth() { return 7; } // 7 символов
+    public int getWidth() { return 7; }
 }
