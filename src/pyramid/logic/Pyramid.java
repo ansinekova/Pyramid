@@ -1,4 +1,6 @@
-package pyramid;
+package pyramid.logic;
+
+import pyramid.ringss.Ring;
 
 public class Pyramid {
     private Ring[] rings;

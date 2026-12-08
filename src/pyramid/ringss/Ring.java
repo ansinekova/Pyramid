@@ -1,4 +1,4 @@
-package pyramid;
+package pyramid.ringss;
 
 public abstract class Ring {
     public abstract void draw(int indent);

@@ -1,4 +1,6 @@
 package pyramid;
+import pyramid.ringss.*; // Импортируем все кольца разом (звездочка)
+import pyramid.logic.Pyramid;
 
 public class Main {
     public static void main(String[] args) {

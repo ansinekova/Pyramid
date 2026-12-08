@@ -1,4 +1,4 @@
-package pyramid;
+package pyramid.ringss;
 
 public class Ring2 extends Ring {
     @Override
