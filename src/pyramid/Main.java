@@ -1,5 +1,5 @@
 package pyramid;
-import pyramid.ringss.*; // Импортируем все кольца разом (звездочка)
+import pyramid.ringss.*;
 import pyramid.logic.Pyramid;
 
 public class Main {
