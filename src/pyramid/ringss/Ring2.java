@@ -2,13 +2,9 @@ package pyramid.ringss;
 
 public class Ring2 extends Ring {
     @Override
-    public void draw(int indent) {
-        System.out.println(spaces(indent) + "OO|OO");
-    }
-
-    @Override
-    public int getNumber() { return 2; }
-
+    public String getImage() { return "OO|OO"; }
     @Override
     public int getWidth() { return 5; }
+    @Override
+    public int getNumber() { return 2; }
 }
